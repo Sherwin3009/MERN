@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market list</title>
+</head>
+<body>
+    <h1>Market list</h1>
+    <p>This is a simple market list.</p>
+
+
+    <input type="text" id="itemInput" placeholder="Add new item"/>
+    <button id="add-item">Add Item</button>
+
+    <!-- dynamic shopping list -->
+
+    <ul id="shopping-list"></ul>
+
+    <p id ="paati-says">Paati says : dei add some tomatoes and bananas</p>
+
+    <script>
+        //Selecting the input field , button , list
+        const inputfield = document.getElementById("itemInput");
+        const addButton = document.getElementById("add-item");
+        const shoppingList = document.getElementById("shopping-list");
+        const paatiSays = document.getElementById("paati-says");
+
+        let shoppingItems = [];
+
+        addButton.addEventListener("click", function(){
+            const newItem = inputfield.value.trim();
+            if(newItem){
+                shoppingItems.push(newItem);
+                const listItem = document.createElement("li");
+                listItem.textContent = newItem;
+                shoppingList.appendChild(listItem);
+                inputfield.value = "";
+            }
+        })
+    </script>
+
+
+</body>
+</html>

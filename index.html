@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM AND DOM MANIPULATION</title>
+</head>
+<body id ="body">
+    <div id ="h1">
+      <h1>Monkey D luffy and king of pirates. My current ability is rubber and so it give me the flexible power. SO that i can give me power of the overrated power</h1>
+    </div>
+    <h2 id ="header2">Crew</h2>
+    <button id = "button">click me</button>
+    <h3>im doing fine and its changed the overall color, then it give me the beautiful chnaged in it
+    </h3>
+    <script>
+        var body = document.getElementById("body")
+        var button = document.getElementById("button")
+        var header1 = document.getElementsByTagName("h1");
+        var header2 = document.getElementById("header2");
+        var header3 = document.getElementsByTagName("h3");
+        button.addEventListener("click", function(){
+            document.body.style.background = "goldenrod";
+            header2.textContent = "WERC";
+            header1[0].style.background = "blue";
+            header1[0].style.color = "white";
+            header3[0].textContent = "bugged is fixed";
+
+
+
+            
+        });
+    </script>
+</body>
+</html>

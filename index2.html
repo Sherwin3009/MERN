@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM2</title>
+</head>
+<body>
+    <h1 id="maintitle">DOM2</h1>
+    <p class = "dom-paragraph">DOM stands for Document Object Model. It is a programming interface for web documents
+that represents the structure of a document as a tree of objects. The DOM allows developers to manipulate the content, structure, and style of a web page dynamically using JavaScript.</p>
+    <p class = "dom-paragraph">With the DOM, you can access and modify elements on a web page, change their attributes, add or remove elements, and respond to user interactions. The DOM provides a way for developers to create dynamic and interactive web pages by allowing them to manipulate the content and structure of a document in real-time.</p>
+    <p class = "dom-paragraph">In summary, the DOM is a powerful tool for web developers that allows them to create dynamic and interactive web pages by providing a way to manipulate the content, structure, and style of a document using JavaScript.</p>
+    <p class ="item">item 1</p>
+    <p class ="item">item 2</p>
+    <p class ="item">item 3</p>
+
+
+    <script>
+        var header = document.getElementById("maintitle");
+        var paragraphs = document.getElementsByClassName("dom-paragraph");
+        var item = document.getElementsByClassName("item");
+        for(var i = 0; i < paragraphs.length; i++){
+            paragraphs[i].style.color = "blue";
+            paragraphs[i].style.fontWeight = "bold";
+        }
+        header.style.color = "red";
+
+        for(var i =0;i<item.length; i++){
+            item[i].style.fontWeight = "bold";
+        } 
+        var newparagraph = document.getElementsByClassName("item");
+
+        newparagraph[newparagraph.length-1].style.color = "yellow";
+        newparagraph[newparagraph.length-1].style.backgroundColor = "black";    
+
+    </script>
+</body>
+</html>
